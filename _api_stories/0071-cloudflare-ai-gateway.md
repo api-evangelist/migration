@@ -3,7 +3,7 @@ title: Agents, Workers - Choose OAuth scopes for Wrangler and the Cloudflare API
   server
 link: https://developers.cloudflare.com/changelog/post/2026-08-22-wrangler-mcp-optional-oauth-scopes/
 published: '2026-08-22'
-provider: cloudflare
-repo: https://github.com/api-evangelist/cloudflare
+provider: cloudflare-ai-gateway
+repo: https://github.com/api-evangelist/cloudflare-ai-gateway
 domain: developers.cloudflare.com
 ---
